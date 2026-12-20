@@ -1,0 +1,82 @@
+/* Estilos personalizados - Semana 4 */
+:root {
+    --color-principal: #00796b;
+    --color-claro: #e0f2f1;
+    --color-acento: #ffb300;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #222;
+    background-color: #f8fafa;
+}
+
+.encabezado-principal {
+    background: linear-gradient(135deg, var(--color-principal), #004d40);
+    color: #fff;
+    padding: 2.5rem 1rem;
+}
+
+.encabezado-principal h1 { font-size: 2.2rem; font-weight: 700; }
+.encabezado-principal h2 { font-size: 1.2rem; font-weight: 400; opacity: .92; }
+
+.barra-navegacion { background-color: var(--color-principal); }
+
+.titulo-seccion {
+    color: var(--color-principal);
+    font-weight: 700;
+    border-bottom: 3px solid var(--color-acento);
+    display: inline-block;
+    padding-bottom: .25rem;
+    margin-bottom: 1.25rem;
+}
+
+.btn-principal {
+    background-color: var(--color-principal);
+    border-color: var(--color-principal);
+    color: #fff;
+}
+.btn-principal:hover { background-color: #005b50; border-color: #005b50; color: #fff; }
+
+.tarjeta-servicio {
+    border: none;
+    border-top: 4px solid var(--color-principal);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .1);
+    transition: transform .2s;
+}
+.tarjeta-servicio:hover { transform: translateY(-4px); }
+
+.caja-horarios {
+    background-color: #fff8e1;
+    border-left: 5px solid var(--color-acento);
+    border-radius: 8px;
+}
+
+.pie-pagina { background-color: var(--color-principal); color: #fff; }
+.pie-pagina a { color: #fff; }
+
+@media (max-width: 576px) {
+    .encabezado-principal h1 { font-size: 1.5rem; }
+    .encabezado-principal h2 { font-size: 1rem; }
+    .btn-responsive { width: 100%; margin-bottom: .5rem; }
+}
+.barra-navegacion .nav-link {
+    color: rgba(255, 255, 255, 0.7);   
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.barra-navegacion .nav-link:hover {
+    color: #ffffff;                  
+    transform: scale(1.2);              
+}
+/* Imagen base */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+img:hover {
+  transform: scale(1.07);
+}
